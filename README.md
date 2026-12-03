@@ -1,6 +1,8 @@
 <h1 align="left">Hi 👋, I'm Sharian Johnson</h1>
 <h3 align="left">A second-year Computer Science student at the University of the West Indies</h3>
 
+- Help Me Make My Master's Dream a Reality! https://gofund.me/cc3f192cf
+
 - 🌱 I’m currently learning **React** and working on my **Blog**
 
 - 👨‍💻 All of my projects are available at [https://github.com/sharian43](https://github.com/sharian43)
